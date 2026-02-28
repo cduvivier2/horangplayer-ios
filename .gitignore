@@ -1,0 +1,39 @@
+# Xcode
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj
+
+# mpv dylibs (bundled at build time)
+**/deps/lib/
+**/deps/include/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
