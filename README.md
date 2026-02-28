@@ -4,6 +4,10 @@ A native macOS media player built with Swift and SwiftUI, powered by [mpv/libmpv
 
 **Website:** [horangplayer.com](https://horangplayer.com)
 
+<p align="center">
+  <img src="resources/screenshot.png" alt="HorangPlayer" width="720">
+</p>
+
 ## Features
 
 - **Broad format support** — Plays virtually any video/audio format via mpv/libmpv (MKV, MP4, AVI, FLAC, etc.)
