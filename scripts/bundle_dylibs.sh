@@ -6,6 +6,7 @@ set -euo pipefail
 
 BREW_PREFIX="$(brew --prefix)"
 MPV_PREFIX="$(brew --prefix mpv)"
+mkdir -p "$(dirname "$0")/../HorangPlayer/deps/lib"
 DEST_DIR="$(cd "$(dirname "$0")/../HorangPlayer/deps/lib" && pwd)"
 
 # Clean destination
