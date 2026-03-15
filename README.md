@@ -46,7 +46,7 @@ brew install xcodegen mpv
 The project bundles mpv and its transitive dependencies as dylibs. Run the bundling script to copy and rewrite rpaths:
 
 ```bash
-cd HorangPlayer-mac
+cd HorangPlayer-ios
 ./scripts/bundle_dylibs.sh
 ```
 
@@ -55,7 +55,7 @@ This copies dylibs from Homebrew into `HorangPlayer/deps/lib/` and rewrites thei
 ### 3. Generate Xcode project
 
 ```bash
-cd HorangPlayer-mac
+cd HorangPlayer-ios
 xcodegen generate
 ```
 
